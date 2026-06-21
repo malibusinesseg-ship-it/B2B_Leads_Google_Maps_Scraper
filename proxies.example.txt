@@ -1,0 +1,13 @@
+# Add one proxy per line. Lines starting with # are ignored.
+# Supported formats:
+#   host:port
+#   scheme://host:port
+#   scheme://username:password@host:port
+#
+# Example (replace with real rotating/residential proxy credentials):
+# http://user:pass@proxy1.yourprovider.com:8000
+# http://user:pass@proxy2.yourprovider.com:8000
+# http://user:pass@proxy3.yourprovider.com:8000
+#
+# Leave this file empty (or all-commented) to run without a proxy pool —
+# the spider will fall back to a single direct "no_proxy" context.

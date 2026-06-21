@@ -1,0 +1,5 @@
+scrapy>=2.11,<3.0
+scrapy-playwright>=0.0.34
+playwright>=1.42
+python-dotenv>=1.0.1
+itemadapter>=0.9.0

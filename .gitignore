@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+proxies.txt
+queries.csv
+output/*
+!output/.gitkeep
+logs/
+*.db
+.scrapy/
+.DS_Store
